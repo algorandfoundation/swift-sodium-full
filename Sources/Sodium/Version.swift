@@ -3,7 +3,7 @@
 //  Sodium
 //
 //  Created by Frank on 13/07/2021.
-//  Copyright © 2021 Frank Denis. All rights reserved.
+//  Copyright © 2021-2027 Frank Denis. All rights reserved.
 //
 
 import Clibsodium

@@ -3,7 +3,7 @@
 //  Example Watch Extension
 //
 //  Created by Joseph Ross on 10/2/18.
-//  Copyright © 2018 Frank Denis. All rights reserved.
+//  Copyright © 2018-2027 Frank Denis. All rights reserved.
 //
 
 import WatchKit
